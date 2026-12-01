@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dev.tastypommeslul.hardcorefix.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"DedicatedServerAccessor",
+		"MixinPlayerList"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

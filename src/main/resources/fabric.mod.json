@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "hardcorefix",
+	"version": "${version}",
+	"name": "HardcoreFix",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/hardcorefix/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.tastypommeslul.hardcorefix.HardcoreFix"
+		],
+		"fabric-datagen": [
+			"dev.tastypommeslul.hardcorefix.HardcoreFixDataGenerator"
+		]
+	},
+	"mixins": [
+		"hardcorefix.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
